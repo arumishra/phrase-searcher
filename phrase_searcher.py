@@ -29,7 +29,7 @@ def chunker(line):
     line=line.split(" ")
     new_list=[]
     if len(line)>=size:
-        for i in range(len(line)):
+        for i in range(len(line)-size+1):
             word=line[i:i+size]
             word=" ".join(word)
             new_list.append(word)
